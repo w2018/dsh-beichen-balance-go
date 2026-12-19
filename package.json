@@ -1,0 +1,74 @@
+{
+  "name": "local-beichen-balance",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "description": "北尘中转站余额（dsh-go 原生）：输入框上方一行余额与今日扣费，点开看用量明细与设置。",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0 || >=0.3.0-alpha.1 <0.4.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "中转站余额",
+      "en": "API balance"
+    },
+    "icon": "coin",
+    "wants": [
+      "clipboard"
+    ],
+    "contributes": {
+      "composer.strip": [
+        {
+          "id": "bal",
+          "icon": "coin",
+          "panel": "balance"
+        }
+      ],
+      "composer.tools": [
+        {
+          "id": "importKey",
+          "label": {
+            "zh": "导入余额Key",
+            "en": "Import"
+          },
+          "icon": "paste"
+        }
+      ],
+      "panels": [
+        {
+          "id": "balance",
+          "title": {
+            "zh": "中转站余额",
+            "en": "API balance"
+          },
+          "icon": "coin",
+          "placement": [
+            "chat.panel",
+            "session.tab",
+            "features"
+          ],
+          "presentation": "sheet"
+        },
+        {
+          "id": "settings",
+          "title": {
+            "zh": "余额设置",
+            "en": "Balance setup"
+          },
+          "icon": "settings",
+          "placement": [
+            "session.tab",
+            "features"
+          ]
+        }
+      ]
+    }
+  }
+}
