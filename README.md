@@ -1,6 +1,6 @@
 # dsh-beichen-balance-go
 
-北尘（Sub2API 系）中转站余额的 **dsh-go 原生插件**：输入框上方一行余额，点开是原生面板，看用量、改设置、导入 Key 都不用离开 App。
+中转站余额的 **dsh-go 原生插件**：输入框上方一行余额，点开是原生面板，看用量、改设置、导入 Key 都不用离开 App。
 
 由 PC 版 [w2018/dsh-beichen-balance](https://github.com/w2018/dsh-beichen-balance) 移植而来，但实现换了：网页半区（React + CSS + `sidebar.footer.action`）和 Host 的 4 个回环 HTTP 路由全部删除，插件直接运行在引擎进程里请求上游，**凭证不经过任何页面、不进对话、不进网页**。
 
